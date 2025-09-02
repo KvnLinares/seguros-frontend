@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Aquí podemos agregar estilos Phoenix adicionales si es necesario */
